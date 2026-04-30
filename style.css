@@ -1,0 +1,571 @@
+body{
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+header{
+    background-image: url(https://edyoda.s3.ap-south-1.amazonaws.com/public/landing-background.png);
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+}
+/* navbar */
+nav{
+    background-color: white;
+    height: 77px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    box-sizing: border-box;
+    /* top: 0px; */
+}
+nav >div{
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    /* padding: 0 28px; */
+    gap: 20px;
+    
+    
+}
+.dropdown-wrap{
+    display: flex;
+    position: relative;
+    align-items: center;
+    cursor: pointer;
+}
+.dropdown-items{
+    width: 150px;
+    border-top: 2px solid rgb(170, 210, 54);
+    padding: 20px;
+    /* right: 24px; */
+    background-color: white;
+    box-shadow: 0 2px 5px #ccc;
+    display: none;
+    position: absolute;
+    z-index: 10;
+    top: 100%;
+    left: 0;
+    
+}
+.dropdown-items a{
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #ccc;
+    padding: 8px 4px;
+    cursor: pointer;
+    color: black;
+}
+.dropdown-wrap:hover .dropdown-items{
+    display: block;
+}
+
+.menu-item{
+    color: black;
+    font-weight: 600;
+    font-size: 14px;
+    margin-right: 24px;
+    cursor: pointer;
+}
+
+#logo{
+    width: 40px;
+    height: 40px; 
+    padding-left: 20px; 
+}
+.material-symbols-outlined{
+    color: black; 
+    cursor: pointer;
+    /* padding-left: 30px; */
+    margin-left:-25px;
+}
+.first-btn{
+    color: white;
+    border: none;
+    background-color: rgb(170,210,54);
+    border-radius: 4px;
+    font-size: 12px;
+    padding: 10px 30px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-right: 16px;
+    border: 0;
+}
+
+
+
+
+/* main -section 1 */
+
+#first-section{
+    width: 100%;
+    height: 100vh;
+}
+#main-text-wrap{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#main-text-wrap h1{
+    width: 100%;
+    max-width: 1100px;
+    font-size: 44px;
+    font-weight: 600;
+    letter-spacing: 8.8px;
+    line-height: 1.2;
+    text-transform: capitalize;
+    text-align: center;
+    margin: 0;
+
+}
+#main-text-wrap p{
+    width: 100%;
+    max-width: 1100px;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    color: #8b8b99;
+    padding-top: 28px;
+    text-align: center;
+}
+
+/* step section */
+#step-section{
+    display: flex;
+    width: 100%;
+    /* height: 80vh; */
+    flex-direction: row;
+    justify-content: stretch;
+}
+#step-1{
+    background-color: #5acda6;
+}
+#step-2{
+    background-color: #91ac41;
+}
+#step-3{
+    background-color: #e4b476;
+}
+#step-4{
+    background-color: #f69dad;
+    
+}
+.step-item{
+    color: white;
+    width: 25%;
+    text-align: center;
+    padding: 112px 48px;
+}
+.step-item i{
+    font-size: 96px;
+    color: white;
+    transition: all 0.3s ease-in-out;
+}
+.step-item i:hover{
+    transform: scale(1.1);
+}
+.step-item h3 {
+    font-weight: 600;
+    font-size: 24px;
+}
+.step-item p{
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    line-height: 1.6;
+}
+
+/* third-step */
+
+#store-section{
+    background-color: #f7eee2;
+    width: 100%;
+    padding-top: 75px;
+    padding-bottom: 75px;
+    text-align: center;
+}
+#store-section >h3{
+    /* text-align: center; */
+    font-weight: 600;
+    font-size: 45px;
+    margin: 0px;
+    margin-bottom: 8px;
+}
+#food-heading{
+    color: #91ac41;
+    font-size: 24px;
+    font-family: 'Caveat', cursive;
+    margin: 0;
+    margin-top: 35px;
+    /* text-align: center; */
+}
+#store-caption{
+    text-align: center;
+    margin: 0;
+    /* font-family: 'Poppins, sans-serif'; */
+    font-size: 16px;
+    font-weight: 500;
+    color: #8b8b99;
+    letter-spacing: 0.5px;
+    margin-bottom: 55px;
+}
+#store-item-wrap{
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    justify-content: stretch;
+    margin: 0 auto;
+    /* flex-direction: row; */
+   
+    
+}
+
+.store-item h3{
+    font-size: 24px;
+    font-weight: 600;
+}
+.store-item p{
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+    color: #8b8b99;
+}
+.store-item{
+    width: 25%;
+    text-align: center;
+    padding: 24px;
+}
+.icon-wrapper {
+    background-color: #e3b375;
+    color: white;
+    border-radius: 50%;
+    padding: 40px;
+    display: inline-block;
+    transition: all 1s;
+}
+.icon-wrapper:hover{
+    transform:scale(1.2);
+}
+.icon-wrapper i{
+    font-size: 60px;
+}
+
+/* testimonial section */
+#testimonial-section{
+    width: 100%;
+    padding-top: 75px;
+    padding-bottom: 75px;
+    text-align: center;
+}
+#testimonial-section >h3{
+    font-weight: 600;
+    font-size: 45px;
+    margin: 0px;
+    margin-bottom: 8px;
+}
+#store-caption2{
+    text-align: center;
+    margin: 0 auto;
+    /* font-family: 'Poppins, sans-serif'; */
+    font-size: 16px;
+    font-weight: 500;
+    color: #8b8b99;
+    letter-spacing: 0.5px;
+    margin-bottom: 55px;
+    max-width: 700px;
+}
+#testimonial-wrap{
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    justify-content: stretch;
+    margin: 0 auto;
+}
+.testimonial-card{
+    width:25%;
+    text-align: center;
+    padding: 40px 30px;
+    margin: 16px;
+    background-color: #f5f6fb;
+    border-top-left-radius: 45px;
+    border-bottom-left-radius: 45px;
+    border-bottom-right-radius: 45px;
+    transition: box-shadow 0.3s ease-in-out;
+}
+.testimonial-card:hover{
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+#card-image{
+    border-radius: 50%;
+    width: 80px;
+}
+.testimonial-card p{
+    /* font-family: 'Poppins, sans-serif'; */
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    font-style: italic;
+    color: #8b8b99;
+    width: 75%;
+    margin: auto;
+    
+
+}
+.testimonial-card h3{
+     /* font-family: 'Poppins, sans-serif'; */
+     font-size: 16px;
+     font-weight: 600;
+     text-transform: uppercase;
+     margin-top: 24px;
+     margin-bottom: 0px;
+}
+.testimonial-card h5{
+    /* font-family: 'Poppins, sans-serif'; */
+    color: #8b8b99;
+    font-size: 12px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* follow-section */
+#follow-section{
+    display: flex;
+    justify-content: stretch;
+    
+}
+#image-section{
+    width: 67%;
+    display: inline-block;
+    margin: 0;
+}
+#image-section img{
+   width: 100%;
+}
+#right-section{
+    width: 33%;
+    margin-left: 0;
+    background-image: url(https://edyoda.s3.ap-south-1.amazonaws.com/public/strawberry-white.png);
+    display: inline-block;
+    background-position: left;
+    background-size: cover;
+}
+.text-wrapper{
+    padding: 70px 100px ;
+    
+}
+.text-wrapper h3{
+    font-size: 50px;
+    text-align: left;
+    font-weight: 600;
+    margin-bottom: 0 0 8px ;
+}
+.text-wrapper p{
+    text-align: left;
+    color: #8b8b99;
+    margin: 0;
+    line-height: 1.6;
+    font-size: 16px;
+}
+#email{
+    border: none;
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border-radius: 4px;
+    font-weight: 500;
+    background-color: white;
+    color: #8b8b99;
+    font-size: 16px;
+    margin-top: 60px;
+    display: block;
+    
+}
+#subscribe-btn{
+    background-color: #f69dad;
+    border: 0px ;
+    padding: 16px 42px;
+    cursor: pointer;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-top: 16px;
+    border-radius: 5px;
+    transition-duration: 0.1s ;
+}
+#subscribe-btn:hover{
+    background-color: transparent;
+    border: 1px solid #f69dad;
+    color: #f69dad;
+}
+
+/*  stats-section */
+#stats-section{
+    background-color: #f6fcfa;
+    width: 100%;
+     
+}
+#stats-wrapper{
+    width: 100%;
+    max-width: 1100px;
+    padding: 100px 0;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    justify-content: stretch;
+}
+.stats-item{
+    width: 25%;
+    padding: 0 64px ;
+}
+.stats-item h3{
+    font-size: 44px;
+    font-weight: 600;
+    margin: 0;
+}
+.stats-item p {
+    color: #57e3b5;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* video section */
+
+#video-section >div{
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align: center;
+}
+#video-section> div h3{
+    color: #8b8b99;
+    font-size: 44px;
+    font-weight: 400;
+}
+#line-seperator{
+    width: 96px;
+    display: inline-block;
+    height: 1px;
+    background-color: #e4b476;
+    margin-bottom: 36px; 
+}
+
+#video-section iframe{
+    width: 100%;
+    height: 425px;
+}
+
+/* address-section */
+#address-wrapper{
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 100px 0;
+
+}
+#address-wrapper div{
+    width: 50%;
+}
+
+.green-heading{
+    color: #91ac41;
+    font-size: 24px;
+    font-family: 'Caveat', cursive;
+    margin-bottom: 0;
+}
+.add-info{
+    /* color: #8b8b99; */
+    font-size: 40px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.add-caption{
+    color: #8b8b99;
+    font-size: 18px;
+}
+.add-heading{
+    font-size: 30px;
+    font-weight: 600;
+}
+.add-line{
+    color: #8b8b99;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    line-height: 2;
+    margin: 0;
+}
+
+#address-wrapper div:last-of-type{
+    width: 40%;
+    /* padding-left: 20px; */
+}
+.section-heading{
+    font-size: 40px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.description{
+    color: #8b8b99;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.input-box{
+    padding: 16px;
+    width: 100%;
+    margin-bottom: 16px;
+    border-radius: 6px;
+    border: 1px solid #e5e6ec;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    color: #8b8b99;
+    box-sizing: border-box;
+
+}
+
+
+.primary-button{
+    background-color: rgb(170, 210, 54);
+    color: white;
+    font-weight: 600;
+    padding: 15px 34px;
+    font-size: 16px;
+    text-transform: uppercase;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+
+}
+
+footer{
+    background-color: #232323;
+    padding: 30px;
+    color: white;
+    text-align: center;
+    letter-spacing: 0.5px;
+    font-size: 14px;
+
+    
+}
+
+/* media queries */
+
+@media (max-width: 720px){
+    .menu-item{
+        display: none;
+    }
+    .material-symbols-outlined{
+        display: none;
+    }
+}
